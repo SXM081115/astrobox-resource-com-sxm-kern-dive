@@ -33,34 +33,70 @@
   ],
   "downloads": {
     "xmb10nfc": {
-      "version": "0.1.0",
-      "file_name": "downloads/Dive-0.1.0.rpk",
-      "versionCode": 10
+      "version": "0.1.2",
+      "file_name": "downloads/Dive-0.1.2-release.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "0.1.2",
+          "content": "优化用户游玩体验"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "0.1.0",
-      "file_name": "downloads/Dive-0.1.0.rpk",
-      "versionCode": 10
+      "version": "0.1.2",
+      "file_name": "downloads/Dive-0.1.2-release.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "0.1.2",
+          "content": "优化用户游玩体验"
+        }
+      ]
     },
     "xmb11": {
-      "version": "0.1.0",
-      "file_name": "downloads/Dive-0.1.0.rpk",
-      "versionCode": 10
+      "version": "0.1.2",
+      "file_name": "downloads/Dive-0.1.2-release.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "0.1.2",
+          "content": "优化用户游玩体验"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "0.1.0",
-      "file_name": "downloads/Dive-0.1.0.rpk",
-      "versionCode": 10
+      "version": "0.1.2",
+      "file_name": "downloads/Dive-0.1.2-release.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "0.1.2",
+          "content": "优化用户游玩体验"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "0.1.0",
-      "file_name": "downloads/Dive-0.1.0.rpk",
-      "versionCode": 10
+      "version": "0.1.2",
+      "file_name": "downloads/Dive-0.1.2-release.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "0.1.2",
+          "content": "优化用户游玩体验"
+        }
+      ]
     },
     "xmb10": {
-      "version": "0.1.0",
-      "file_name": "downloads/Dive-0.1.0.rpk",
-      "versionCode": 10
+      "version": "0.1.2",
+      "file_name": "downloads/Dive-0.1.2-release.rpk",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "0.1.2",
+          "content": "优化用户游玩体验"
+        }
+      ]
     }
   },
   "ext": {
